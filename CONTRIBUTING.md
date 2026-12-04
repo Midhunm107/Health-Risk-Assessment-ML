@@ -8,7 +8,7 @@ Three people work in this repository. To avoid stepping on each other, every cha
 |------|-------|-------|
 | Decision Tree | `notebooks/01_decision_tree.ipynb`, `results/confusion_matrices/dt_*`, `results/visualizations/dt_tree.png` | Adithya Dev |
 | Random Forest | `notebooks/02_random_forest.ipynb`, `results/*/rf_*` | Midhun M. Pillai |
-| XGBoost | `notebooks/03_xgboost.ipynb`, `results/*/xgb_*` | Midhun M. Pillai |
+| XGBoost | `notebooks/03_xgboost.ipynb`, `results/*/xgb_*` | Joyal John Mathew |
 | WEKA clustering | `notebooks/04_weka_clustering.md` (or notebook), `results/visualizations/weka_*` | Joyal John Mathew |
 | Shared code, app, docs | `src/`, `app/`, `docs/`, `README.md` | Anyone, via pull request, reviewed by one other member |
 
